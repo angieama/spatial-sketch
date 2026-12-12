@@ -14,14 +14,14 @@ Pinch your thumb and index finger to paint glowing 3D tubes into your real room 
 
 | | |
 |---|---|
-| 🤏 **Pinch to draw** | Right-hand pinch paints a stroke at your fingertips. Pinch detection uses **hysteresis** (start at 1.8 cm, release at 3.5 cm) plus a few frames of grace for tracking dropouts, so strokes don't break when your fingers wobble. |
-| 〰️ **Smooth strokes** | Fingertip positions go through a **One Euro filter**, which smooths heavily when you move slowly (no jitter) and lightly when you move fast (no lag). Points are resampled by distance to keep meshes light. |
-| 🧵 **Real 3D geometry** | Each stroke is a tube mesh built from scratch, with **parallel-transport frames** so it never twists or pinches (even on vertical lines), tapered ends, end caps, and correct normals and UVs. |
-| ✋ **Palm palette** | Turn your left palm towards your face and a palette appears above it, with 8 colours, 3 brush sizes, and Undo / Redo / Clear / Save / Load / Export. Press buttons by touching them with your right index fingertip. There is no controller and no laser pointer. |
-| 🧽 **Pinch to erase** | Left-hand pinch near a stroke deletes it. |
-| ↩️ **Undo / redo** | Every change can be undone, including erasing, clearing and loading. |
-| 💾 **Save & export** | Sketches save as versioned JSON. **Export to OBJ** with per-vertex colours opens in Blender, MeshLab and other 3D tools, with the axes converted to right-handed. |
-| 🖥️ **Desktop mode** | No headset? Press Play: draw with the mouse at an adjustable depth, and use the palette with clicks. |
+|  **Pinch to draw** | Right-hand pinch paints a stroke at your fingertips. Pinch detection uses **hysteresis** (start at 1.8 cm, release at 3.5 cm) plus a few frames of grace for tracking dropouts, so strokes don't break when your fingers wobble. |
+|  **Smooth strokes** | Fingertip positions go through a **One Euro filter**, which smooths heavily when you move slowly (no jitter) and lightly when you move fast (no lag). Points are resampled by distance to keep meshes light. |
+|  **Real 3D geometry** | Each stroke is a tube mesh built from scratch, with **parallel-transport frames** so it never twists or pinches (even on vertical lines), tapered ends, end caps, and correct normals and UVs. |
+|  **Palm palette** | Turn your left palm towards your face and a palette appears above it, with 8 colours, 3 brush sizes, and Undo / Redo / Clear / Save / Load / Export. Press buttons by touching them with your right index fingertip. There is no controller and no laser pointer. |
+|  **Pinch to erase** | Left-hand pinch near a stroke deletes it. |
+|  **Undo / redo** | Every change can be undone, including erasing, clearing and loading. |
+|  **Save & export** | Sketches save as versioned JSON. **Export to OBJ** with per-vertex colours opens in Blender, MeshLab and other 3D tools, with the axes converted to right-handed. |
+|  **Desktop mode** | No headset? Press Play: draw with the mouse at an adjustable depth, and use the palette with clicks. |
 
 ## Controls
 
